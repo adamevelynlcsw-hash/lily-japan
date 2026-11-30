@@ -45,4 +45,8 @@ Saves live in the phone's browser. The site reminds Lily to download a backup on
 ## Edit the guide
 All places are in the `window.GUIDE` list inside `index.html`. Copy one line, change the fields, and commit. `ja` (the Japanese name) is optional but helps Wanderlog and Google Maps find the right place. When you change `index.html`, bump the version in `sw.js` (`lily-japan-v2` → `v3`) so phones pick up the update. Price key: ¥ under ¥1,500 per person, ¥¥ ¥1,500–5,000, ¥¥¥ ¥5,000+.
 
+**Ranking.** Explore lists places best-first by a 0–100 score. Each place has six 1–5 ratings in `window.RATINGS` (can't miss, unique, very Japanese, quality, not a tourist trap, easy by train), and `window.SCORE_FACTORS` holds the weights. Change a weight to change what matters most. A new place needs a `RATINGS` line too, or it sorts to the end with no score.
+
+**Solo trips.** `window.SOLO` lists places that work well alone (id plus one line on why). They show under the 🎒 Solo trips filter.
+
 Hours and prices change. Every card has a 📍 Map button. Check Google Maps before going.

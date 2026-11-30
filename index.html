@@ -42,6 +42,11 @@ textarea{width:100%;min-height:60px}
 .order{font-size:13px;background:#fff7e8;border-radius:8px;padding:6px 8px}
 .fun{font-size:13px;background:#fff0f3;border-radius:8px;padding:6px 8px}
 .src{font-size:12px;color:var(--mute)}
+.score{flex:0 0 auto;background:var(--gold);color:var(--ink);font-weight:700;font-size:13px;border-radius:999px;padding:3px 9px;white-space:nowrap}
+.why{font-size:12px;color:var(--mute)}
+.why summary{cursor:pointer}
+.why ul{margin:4px 0 0;padding-left:18px}
+.solo{font-size:13px;background:#eef3ff;border-radius:8px;padding:6px 8px}
 .src a{color:var(--mute)}
 .card .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
 .btn{border:0;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px;cursor:pointer;background:var(--pink);color:#fff;text-decoration:none;display:inline-block}
@@ -370,13 +375,146 @@ window.GUIDE = [
 {id:"o-uranamba",city:"Osaka",cat:"Drink",name:"Ura-Namba",ja:"裏なんば",area:"Namba",price:"¥¥",desc:"Backstreets behind Namba packed with small izakaya and standing bars. Where locals go instead of Dotonbori.",order:"Bar-hop: one drink and one dish per place.",tags:"izakaya nightlife local",fun:"Where locals actually drink: tiny bars, standing counters and cheap bites.",src:["https://maido-bob.osaka/en/2023/01/30/uranamba-izakaya/", "https://www.magical-trip.com/media/discover-the-food-kitchen-of-osaka-ura-namba"]},
 {id:"o-uratenma",city:"Osaka",cat:"Drink",name:"Ura-Tenma",ja:"裏天満",area:"Tenma",price:"¥¥",desc:"Dense web of cheap izakaya under and around the train tracks. Loud, friendly, great value.",order:"Highballs and skewers.",tags:"izakaya cheap nightlife",fun:"Cheap, loud, friendly izakaya under the tracks. Great value night out.",src:["https://insideosaka.com/ikeda-cho-ura-tenma-tenroku-jr-tenma-area/", "https://maido-bob.osaka/en/2022/11/18/temma-izakaya/"]},
 {id:"o-hozenji",city:"Osaka",cat:"See",name:"Hozenji Yokocho",ja:"法善寺横丁",area:"Namba",price:"¥",desc:"Quiet stone-paved lane with a moss-covered statue people splash with water for luck. Lovely at night.",order:"Splash the statue, then dinner nearby.",tags:"alley shrine night quiet",fun:"A quiet lantern lane where you splash a mossy statue for luck.",src:["https://www.japan.travel/en/spot/1109/", "https://www.gltjp.com/en/directory/item/11897/"]},
+{id:"o-housing",city:"Osaka",cat:"See",name:"Osaka Museum of Housing and Living",ja:"大阪くらしの今昔館",area:"Tenjinbashisuji 6-chome",price:"¥",desc:"A full-size 1830s Osaka street built indoors on the 9th floor: shops, houses and alleys you can walk into. About ¥600. Closed Tuesdays.",order:"Ask about the kimono or yukata rental to wander the old street dressed up, then walk Tenjinbashisuji arcade after.",tags:"museum edo history old street indoor rainy day kimono",fun:"Walk into a life-size old Osaka street and peek inside the shops and homes. Great on a rainy day.",src:["https://osaka-info.jp/en/spot/osaka-museum-housing-living/", "https://www.littledayout.com/osaka-museum-of-housing-and-living-walk-the-streets-of-osaka-in-the-edo-period/"]},
 {id:"o-umedasky",city:"Osaka",cat:"See",name:"Umeda Sky Building",ja:"梅田スカイビル",area:"Umeda",price:"¥¥",desc:"Open-air 'floating garden' observatory. Go at sunset.",order:"Kiji okonomiyaki in the basement first.",tags:"view sunset",fun:"Ride a see-through escalator to an open-air sky deck at sunset.",src:["https://www.nippon.com/en/views/b06401/dramatic-architecture-and-views-at-osaka%E2%80%99s-umeda-sky-building.html", "https://www.lonelyplanet.com/points-of-interest/umeda-sky-building/423409"]},
 {id:"o-castle",city:"Osaka",cat:"See",name:"Osaka Castle park",ja:"大阪城公園",area:"Chuo",price:"¥",desc:"Plum grove in early March, cherry blossoms late March. The park beats the museum inside.",order:"Picnic from a konbini.",tags:"castle park plum sakura",fun:"Picnic under blossoms in a park around a giant castle.",src:["https://osaka-info.jp/en/spot/osaka-castle-park/", "https://www.timeout.com/osaka/things-to-do/plum-blossoms-at-osaka-castle-park"]},
 {id:"o-usj",city:"Osaka",cat:"Do",name:"Universal Studios Japan (Super Nintendo World)",ja:"ユニバーサル・スタジオ・ジャパン",area:"Bay area",price:"¥¥¥",desc:"Big ticket, but a blast with friends. Nintendo World needs a timed-entry ticket or Express Pass.",order:"Buy Express Pass ahead for weekend visits.",tags:"theme park nintendo popular",fun:"Throw shells in Mario Kart and drink butterbeer. Big fun with friends.",src:["https://www.timeout.com/osaka/attractions/ultimate-guide-to-universal-studios-japan-in-osaka-top-tips-and-hacks", "https://www.usj.co.jp/e/faq/"]},
 {id:"o-kobe",city:"Osaka",cat:"Day trip",name:"Kobe",ja:"神戸",area:"30 min from Osaka",price:"¥¥¥",desc:"Kobe beef lunch sets cost far less than dinner. Add the harbor and Nada sake breweries.",order:"Kobe beef teppanyaki lunch set.",tags:"kobe beef day trip sake",fun:"Real Kobe beef at lunch prices, then a harbor walk.",src:["https://osaka-info.jp/en/discover-kansai/gastronomic-adventure-kobe/", "https://japancheapo.com/entertainment/kobe-things-to-do"]},
 {id:"o-minoo",city:"Osaka",cat:"Day trip",name:"Minoo Park waterfall walk",ja:"箕面公園",area:"25 min from Umeda",price:"¥",desc:"A forest valley trail along a river to a 108-ft waterfall, passing a mountain temple on the way. Paved and gentle, about 45 minutes each way.",order:"Snack on momiji tempura (fried maple leaves) from the shops along the path.",tags:"nature waterfall hike forest temple day trip",fun:"Fried maple leaves as a snack and a big waterfall at the end, 25 minutes from the city.",src:["https://www.mino-park.jp/", "https://www.japan-guide.com/e/e4019.html"]},
-{id:"o-himeji",city:"Osaka",cat:"Day trip",name:"Himeji Castle",ja:"姫路城",area:"1 hr from Osaka",price:"¥¥",desc:"Japan's most beautiful original castle. Half day, easy by shinkansen.",order:"Add Kokoen garden next door.",tags:"castle day trip",fun:"A bright white castle that looks like a fairytale. Super photogenic.",src:["https://www.japan-guide.com/e/e3502.html", "https://www.japan.travel/en/us/blog/himejis-other-star/"]}
+{id:"o-himeji",city:"Osaka",cat:"Day trip",name:"Himeji Castle",ja:"姫路城",area:"1 hr from Osaka",price:"¥¥",desc:"Japan's most beautiful original castle. Half day, easy by shinkansen.",order:"Add Kokoen garden next door.",tags:"castle day trip",fun:"A bright white castle that looks like a fairytale. Super photogenic.",src:["https://www.japan-guide.com/e/e3502.html", "https://www.japan.travel/en/us/blog/himejis-other-star/"]},
+{id:"o-koyasan",city:"Osaka",cat:"Day trip",name:"Koyasan (Mount Koya)",ja:"高野山",area:"About 2 hr from Namba",price:"¥¥",desc:"A mountain town of 100-plus temples, with a lantern-lit forest cemetery (Okunoin) under giant cedars. Nankai train from Namba, then a cable car and bus. A long day, so start early.",order:"Walk Okunoin end to end, see Kongobuji and the red Danjo Garan pagoda, and have shojin ryori (temple vegetarian lunch) if you can.",tags:"temple forest mountain cemetery nature buddhist day trip quiet",fun:"Moss, mist and thousands of old stone lanterns in a cedar forest. One of the most magical walks in Japan.",src:["https://www.japan-guide.com/e/e4904.html", "https://www.timeout.com/osaka/travel/how-to-take-the-gran-tenku-sightseeing-train-from-osaka-to-koyasan"]},
+{id:"o-arima",city:"Osaka",cat:"Day trip",name:"Arima Onsen",ja:"有馬温泉",area:"About 1 hr from Osaka (via Kobe)",price:"¥¥",desc:"One of Japan's oldest hot spring towns, tucked in the hills behind Kobe. Rusty-gold 'Kin no Yu' and clear 'Gin no Yu' public baths, plus steep little lanes of snack shops.",order:"A soak at Kin no Yu, then tansan senbei (thin soda crackers) and a bottle of Arima cider.",tags:"onsen hot spring bath relax nature town day trip",fun:"Soak in gold-colored hot spring water, then snack your way down old hillside lanes.",src:["https://japancheapo.com/entertainment/arima-onsen-kobe/", "https://www.ana.co.jp/en/it/japan-travel-planner/hyogo/0000009.html"]},
 ];
+
+// ---------------- RANKING ----------------
+// Each place gets six 1–5 ratings, in this order. Edit WEIGHTS to change what matters most.
+// Score = weighted average, shown as 0–100. Explore lists places best-first.
+window.SCORE_FACTORS = [
+  {key:"must",   label:"Can't miss",       weight:3},
+  {key:"unique", label:"Unique",           weight:2},
+  {key:"japan",  label:"Very Japanese",    weight:2},
+  {key:"qual",   label:"Quality",          weight:2},
+  {key:"fair",   label:"Not a tourist trap", weight:1.5},
+  {key:"train",  label:"Easy by train",    weight:1}
+];
+// id: [can't miss, unique, very Japanese, quality, not a tourist trap, easy by train]
+// New places need a line here too, or they sort to the end without a score.
+window.RATINGS = {
+"t-fuunji":[3,3,4,5,5,5],  // Fuunji
+"t-tsujihan":[4,4,4,5,4,5], // Tsujihan
+"t-uogashi":[3,4,5,4,5,5], // Uogashi Nihon-Ichi (standing sushi)
+"t-omoide":[4,4,5,3,3,5],  // Omoide Yokocho
+"t-gyozaro":[2,2,3,4,5,5], // Harajuku Gyoza-ro
+"t-narikura":[3,3,4,5,4,5], // Tonkatsu Narikura
+"t-kikanbo":[3,4,4,4,5,5], // Kikanbo
+"t-monja":[3,4,5,3,4,5],   // Tsukishima Monja Street
+"t-tsukiji":[4,3,5,4,2,5], // Tsukiji Outer Market breakfast
+"t-depachika":[4,4,5,5,4,5], // Isetan Shinjuku depachika
+"t-ebisuyoko":[3,3,4,3,4,5], // Ebisu Yokocho
+"t-goldengai":[4,5,5,3,3,5], // Golden Gai
+"t-benfiddich":[3,5,4,5,2,5], // Bar Benfiddich
+"t-sgclub":[2,3,2,5,2,5],  // The SG Club
+"t-nonbei":[3,4,5,3,3,5],  // Nonbei Yokocho
+"t-karaoke":[3,2,4,3,4,5], // Private-room karaoke
+"t-kappabashi":[4,4,5,4,4,5], // Kappabashi Kitchen Town
+"t-kamaasa":[3,4,5,5,3,5], // Kama-Asa
+"t-kamata":[3,3,5,4,4,5],  // Kamata Hakensha
+"t-kiya":[2,3,5,5,3,5],    // Nihonbashi Kiya
+"t-itoya":[3,3,4,5,4,5],   // Ginza Itoya
+"t-loft":[2,2,4,4,4,5],    // Shibuya Loft
+"t-donki":[3,3,4,2,4,5],   // Don Quijote (MEGA Shibuya)
+"t-beamsjapan":[2,3,5,4,3,5], // BEAMS Japan
+"t-nakano":[3,5,5,3,4,5],  // Nakano Broadway
+"t-gacha":[2,4,5,3,5,5],   // Gashapon Department Store
+"t-shimokita":[3,3,3,4,4,5], // Shimokitazawa
+"t-koenji":[3,4,4,4,5,5],  // Koenji
+"t-kiddyland":[2,2,4,3,3,5], // Kiddy Land Harajuku
+"t-purikura":[3,4,5,3,5,5], // Purikura photo booths
+"t-yanaka":[3,4,5,3,5,5],  // Yanaka Ginza
+"t-gotokuji":[3,5,5,4,5,4], // Gotokuji Temple
+"t-kabuki":[3,5,5,5,4,5],  // Kabuki-za single-act seats
+"t-sento":[3,4,5,4,5,4],   // Neighborhood sento bath
+"t-teamlab":[4,5,2,5,3,5], // teamLab Planets
+"t-shibuyasky":[4,3,2,4,3,5], // Shibuya Sky at sunset
+"t-nakameguro":[3,3,4,4,5,5], // Nakameguro canal
+"t-kamakura":[4,4,5,4,4,4], // Kamakura and Enoshima
+"t-hakone":[4,4,5,5,3,4],  // Hakone overnight
+"t-takao":[3,3,4,4,5,5],   // Mount Takao hike
+"k-inari":[5,5,5,5,5,5],   // Fushimi Inari Taisha
+"k-nishiki":[4,3,5,3,2,5], // Nishiki Market
+"k-aritsugu":[4,4,5,5,3,5], // Aritsugu
+"k-omen":[3,3,5,4,4,3],    // Omen (Ginkakuji)
+"k-daiichi":[2,2,4,4,5,5], // Honke Daiichi-asahi
+"k-nakamuraken":[2,4,5,4,5,4], // Nakamura-ken
+"k-pontocho":[3,4,5,4,2,5], // Pontocho alley
+"k-beesknees":[2,4,2,5,2,5], // Bee's Knees
+"k-lescamoteur":[2,5,2,4,3,5], // L'Escamoteur
+"k-fushimisake":[3,3,5,4,4,5], // Fushimi sake district
+"k-ippodo":[3,3,5,5,4,5],  // Ippodo Tea
+"k-kyukyodo":[2,3,5,4,4,5], // Kyukyodo
+"k-ichizawa":[2,4,4,5,3,4], // Ichizawa Shinzaburo Hanpu
+"k-kaikado":[2,5,5,5,3,4], // Kaikado tea caddies and cafe
+"k-teramachi":[2,2,4,3,4,5], // Teramachi and Shinkyogoku arcades
+"k-toji":[3,4,5,3,5,5],    // To-ji flea market (21st of each month)
+"k-kitano":[3,3,5,4,4,3],  // Kitano Tenmangu plum garden
+"k-kimono":[3,2,5,3,3,5],  // Kimono rental
+"k-tea":[3,3,5,4,3,4],     // Tea ceremony class
+"k-gion":[4,4,5,4,5,4],    // Gion at dusk
+"k-otagi":[2,5,5,4,5,2],   // Otagi Nenbutsu-ji
+"k-monkeys":[3,4,3,4,5,5], // Arashiyama Monkey Park
+"k-philosopher":[4,3,5,4,5,3], // Philosopher's Path
+"k-nara":[5,5,5,5,5,5],    // Nara deer park
+"k-uji":[3,3,5,4,4,5],     // Uji matcha town
+"k-kurama":[4,4,5,5,5,4],  // Kurama to Kibune hike
+"o-sumo":[4,5,5,5,3,5],    // March Grand Sumo Tournament
+"o-doguya":[3,3,5,4,4,5],  // Sennichimae Doguyasuji
+"o-tower":[2,2,4,4,3,5],   // Tower Knives Osaka
+"o-sakai":[3,4,5,5,4,4],   // Sakai knife town
+"o-harukoma":[3,3,5,5,5,5], // Harukoma
+"o-mizuno":[3,2,5,4,3,5],  // Mizuno
+"o-kiji":[3,3,5,4,4,5],    // Kiji
+"o-takoyaki":[4,3,5,3,5,5], // Takoyaki crawl
+"o-jinrui":[2,3,4,4,5,4],  // Jinrui Mina Menrui
+"o-kushikatsu":[4,3,5,3,4,5], // Shinsekai kushikatsu
+"o-yakiniku":[2,2,4,5,2,5], // Matsusakagyu Yakiniku M
+"o-fukutaro":[3,3,5,4,4,5], // Fukutaro
+"o-tenjinbashi":[3,4,5,3,5,5], // Tenjinbashisuji Shotengai
+"o-amemura":[2,3,3,3,4,5], // Amerikamura
+"o-nakazaki":[2,4,4,3,4,5], // Nakazakicho
+"o-denden":[2,3,4,3,4,5],  // Den Den Town
+"o-hankyu":[3,4,5,5,4,5],  // Hankyu Umeda depachika
+"o-uranamba":[3,4,5,4,4,5], // Ura-Namba
+"o-uratenma":[3,4,5,4,5,5], // Ura-Tenma
+"o-hozenji":[3,4,5,3,5,5], // Hozenji Yokocho
+"o-housing":[2,4,5,4,5,5], // Osaka Museum of Housing and Living
+"o-umedasky":[3,3,2,4,4,5], // Umeda Sky Building
+"o-castle":[3,2,4,3,4,5],  // Osaka Castle park
+"o-usj":[3,4,2,4,2,4],     // Universal Studios Japan (Super Nintendo World)
+"o-kobe":[3,3,3,4,3,5],    // Kobe
+"o-minoo":[3,3,4,4,5,5],   // Minoo Park waterfall walk
+"o-himeji":[5,4,5,5,5,5],  // Himeji Castle
+"o-koyasan":[4,5,5,5,4,3], // Koyasan (Mount Koya)
+"o-arima":[3,4,5,4,4,3],   // Arima Onsen
+};
+
+// ---------------- SOLO TRIPS ----------------
+// Places that work great alone (say, while friends do Universal). id: one line on why.
+window.SOLO = {
+"o-koyasan":"A full, peaceful day while the group does Universal. Easy to do at your own pace.",
+"o-arima":"Onsen are naturally a solo thing (baths are split by gender anyway). About an hour from Osaka.",
+"o-himeji":"Simple train ride, clear route, and you can linger in the garden as long as you like.",
+"o-sakai":"Take your time picking a knife with no one waiting on you.",
+"o-minoo":"Easy, safe forest walk to a waterfall, 25 minutes from Umeda.",
+"o-housing":"A relaxed half day in Osaka, close to the Tenjinbashisuji snack arcade.",
+"k-nara":"Deer, temples and big parks. Easy to wander alone, 45 min from Osaka.",
+"k-kurama":"A clear, well-marked trail with a train at each end.",
+"k-uji":"Small, walkable matcha town. Perfect for a slow solo café crawl.",
+"k-inari":"Go at sunrise alone and have the gates almost to yourself.",
+"t-takao":"Popular, well-signed hike with a cable car if your legs get tired.",
+"t-kamakura":"Easy train day of temples, beach and snacks.",
+"t-kabuki":"Single-act seats are made for dropping in on your own.",
+"t-sento":"Baths are split by gender, so going solo is normal.",
+};
 
 window.KNIFE_TIPS = [
 "Best first knife: a 210 mm gyuto (chef's knife) or a 165–180 mm santoku. Budget about ¥15,000–40,000 for a great one.",
@@ -393,6 +531,15 @@ window.KNIFE_TIPS = [
 (function(){
 "use strict";
 const G = window.GUIDE || [];
+const FACTORS = window.SCORE_FACTORS || [];
+const RATINGS = window.RATINGS || {};
+const SOLO = window.SOLO || {};
+// 0–100: weighted average of the 1–5 ratings (1 = 0, 5 = 100). Unrated places return null.
+function scoreOf(it){
+  const r = RATINGS[it.id]; if(!r || !FACTORS.length) return null;
+  let w=0, t=0; FACTORS.forEach((f,i)=>{ const v=+r[i]; if(v>=1&&v<=5){ w+=f.weight; t+=f.weight*(v-1)/4; } });
+  return w ? Math.round(100*t/w) : null;
+}
 const KEY = "lilyTrip.v1";
 const CATS = ["Eat","Drink","Shop","Knife","Do","See","Day trip"];
 const CAT_ICON = {Eat:"🍜",Drink:"🍸",Shop:"🛍️",Knife:"🔪",Do:"🎎",See:"⛩️","Day trip":"🚄"};
@@ -443,9 +590,9 @@ function showTab(name){ document.querySelectorAll("nav button").forEach(b=>{ b.c
 $("#tabs").addEventListener("click", e=>{ const b=e.target.closest("button[data-tab]"); if(b){ showTab(b.dataset.tab); try{ history.replaceState(null,"","#"+b.dataset.tab);}catch(_){} } });
 
 // explore
-const F = {q:"", city:"All", cat:"All", price:"All", saved:"0"};
+const F = {q:"", city:"All", cat:"All", price:"All", saved:"0", solo:"0", sort:"score"};
 function chips(el, key, opts){ el.innerHTML = opts.map(o=>`<button aria-pressed="${F[key]===o}" class="chip${F[key]===o?" on":""}" data-k="${key}" data-v="${esc(o)}">${o==="All"?"All "+({city:"cities",cat:"types",price:"prices"}[key]):(CAT_ICON[o]?CAT_ICON[o]+" ":"")+esc(o)}</button>`).join(""); }
-document.addEventListener("click", e=>{ const c=e.target.closest(".chip[data-k]"); if(c){ F[c.dataset.k]=c.dataset.v; renderExplore(); } const x=e.target.closest("[data-act=clearF]"); if(x){ Object.assign(F,{q:"",city:"All",cat:"All",price:"All",saved:"0"}); $("#q").value=""; renderExplore(); } });
+document.addEventListener("click", e=>{ const c=e.target.closest(".chip[data-k]"); if(c){ F[c.dataset.k]=c.dataset.v; renderExplore(); } const x=e.target.closest("[data-act=clearF]"); if(x){ Object.assign(F,{q:"",city:"All",cat:"All",price:"All",saved:"0",solo:"0"}); $("#q").value=""; renderExplore(); } });
 $("#q").addEventListener("input", e=>{ F.q=e.target.value; renderExplore(); });
 
 // Sources: small links so anyone can see where a pick came from
@@ -456,15 +603,22 @@ function srcHTML(it){
   if(!list.length) return "";
   return `<div class="src">${list.length>1?"Sources":"Source"}: ${list.map(u=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(srcName(u))}</a>`).join(" · ")}</div>`;
 }
+function whyHTML(it){
+  const r = RATINGS[it.id], sc = scoreOf(it); if(!r || sc==null) return "";
+  const dots = v => "●".repeat(v)+"○".repeat(5-v);
+  return `<details class="why"><summary>Why ⭐ ${sc}?</summary><ul>${FACTORS.map((f,i)=>`<li>${esc(f.label)}: <span aria-label="${+r[i]} of 5">${dots(+r[i])}</span></li>`).join("")}</ul></details>`;
+}
 function cardHTML(it, opts){
   opts = opts || {};
   const saved = isSaved(it.id);
   return `<div class="card">
-   <div class="top"><div><span class="tag ${esc(it.city)}">${esc(it.city)}</span><span class="meta">${CAT_ICON[it.cat]||""} ${esc(it.cat)}${it.area?" · "+esc(it.area):""}${it.price?" · "+esc(it.price):""}</span><h4>${esc(it.name)}${it.ja?` <span class="meta" lang="ja">${esc(it.ja)}</span>`:""}</h4></div></div>
+   <div class="top"><div><span class="tag ${esc(it.city)}">${esc(it.city)}</span><span class="meta">${CAT_ICON[it.cat]||""} ${esc(it.cat)}${it.area?" · "+esc(it.area):""}${it.price?" · "+esc(it.price):""}</span><h4>${esc(it.name)}${it.ja?` <span class="meta" lang="ja">${esc(it.ja)}</span>`:""}</h4></div>${scoreOf(it)!=null?`<span class="score" title="Our score out of 100">⭐ ${scoreOf(it)}</span>`:""}</div>
    ${it.addr?`<div class="meta">📍 ${esc(it.addr)}</div>`:""}
    ${it.desc?`<div>${esc(it.desc)}</div>`:""}
    ${it.order?`<div class="order"><b>Get:</b> ${esc(it.order)}</div>`:""}
    ${it.fun?`<div class="fun"><b>Why it's fun:</b> ${esc(it.fun)}</div>`:""}
+   ${SOLO[it.id]?`<div class="solo"><b>🎒 Solo pick:</b> ${esc(SOLO[it.id])}</div>`:""}
+   ${whyHTML(it)}
    ${srcHTML(it)}
    ${opts.extra||""}
    <div class="acts">
@@ -477,18 +631,21 @@ function renderExplore(){
   chips($("#cityChips"),"city",["All","Tokyo","Kyoto","Osaka"]);
   chips($("#catChips"),"cat",["All"].concat(CATS));
   chips($("#priceChips"),"price",["All","¥","¥¥","¥¥¥"]);
-  $("#priceChips").insertAdjacentHTML("beforeend", `<button aria-pressed="${F.saved==="1"}" class="chip${F.saved==="1"?" on":""}" data-k="saved" data-v="${F.saved==="1"?"0":"1"}">💖 Saved only</button><button class="chip" data-act="clearF">✕ Clear</button>`);
+  $("#priceChips").insertAdjacentHTML("beforeend", `<button aria-pressed="${F.solo==="1"}" class="chip${F.solo==="1"?" on":""}" data-k="solo" data-v="${F.solo==="1"?"0":"1"}">🎒 Solo trips</button><button aria-pressed="${F.saved==="1"}" class="chip${F.saved==="1"?" on":""}" data-k="saved" data-v="${F.saved==="1"?"0":"1"}">💖 Saved only</button><button class="chip" data-act="clearF">✕ Clear</button>`);
   const terms = F.q.toLowerCase().split(/\s+/).filter(Boolean);
   const list = allItems().filter(it=>{
     if(F.city!=="All" && it.city!==F.city) return false;
     if(F.cat!=="All" && it.cat!==F.cat) return false;
     if(F.price!=="All" && it.price!==F.price) return false;
     if(F.saved==="1" && !isSaved(it.id)) return false;
+    if(F.solo==="1" && !SOLO[it.id]) return false;
     if(!terms.length) return true;
     const hay = [it.name,it.ja,it.addr,it.area,it.city,it.cat,it.desc,it.order,it.fun,it.tags].join(" ").toLowerCase();
     return terms.every(t=>hay.includes(t));
   });
-  $("#count").textContent = list.length + " of " + allItems().length + " places";
+  if(F.sort==="az") list.sort((a,b)=>a.name.localeCompare(b.name));
+  else list.sort((a,b)=>{ const x=scoreOf(a), y=scoreOf(b); return (y==null?-1:y)-(x==null?-1:x) || a.name.localeCompare(b.name); });
+  $("#count").innerHTML = esc(list.length + " of " + allItems().length + " places") + ` · Sort: <button class="chip${F.sort==="score"?" on":""}" aria-pressed="${F.sort==="score"}" data-k="sort" data-v="score">⭐ Best first</button> <button class="chip${F.sort==="az"?" on":""}" aria-pressed="${F.sort==="az"}" data-k="sort" data-v="az">A–Z</button>`;
   $("#results").innerHTML = list.length ? list.map(it=>cardHTML(it)).join("") : `<div class="empty">Nothing matches. Try fewer words or <button class="btn small ghost" data-act="clearF">clear filters</button></div>`;
 }
 
